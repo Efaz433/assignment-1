@@ -1,4 +1,24 @@
+/* common font */
 .common-font {
     font-family: "Inter", sans-serif;
     font-optical-sizing: auto;
+}
+
+/* common margin */
+.common-margin {
+    margin: 0px 60px 50px 60px;
+}
+
+/* common btn */
+.common-btn {
+    border: none;
+    background-color: #469165;
+    padding: 10px 15px;
+    border-radius: 4px;
+    color: white;
+    cursor: grab;
+}
+
+.common-btn:hover {
+    background-color: peru;
 }
