@@ -75,3 +75,21 @@ header {
 .btn-2:hover {
     background-color: peru;
 }
+
+/* footer styles */
+footer {
+    background-color: #001931;
+    color: white;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+
+}
+
+.copyright-notes {
+    text-align: center;
+}
