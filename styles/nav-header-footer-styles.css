@@ -52,10 +52,14 @@ header {
 }
 
 .btn-1 {
-    border: 2px solid white background-color: white;
-    color: #30B868;
+    border: 2px solid white;
+    color: lightgreen;
     border-radius: 10px;
     padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 }
 
 .btn-2 {
@@ -80,6 +84,7 @@ header {
 footer {
     background-color: #001931;
     color: white;
+    padding: 10px 0px;
 }
 
 .footer-top {
